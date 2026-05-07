@@ -1,0 +1,19 @@
+# Credentials
+.env
+
+# Python
+__pycache__/
+venv/
+*.py[cod]
+
+# AI Models & Data
+models_cache/
+faiss_medical_index/
+*.csv
+
+# Node / React
+node_modules/
+dist/
+
+# OS files
+.DS_Store

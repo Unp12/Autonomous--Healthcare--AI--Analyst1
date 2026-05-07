@@ -1,0 +1,6 @@
+CLINICAL GUIDELINES FOR DIABETES MANAGEMENT:
+Type 2 Diabetes Mellitus (T2DM) is characterized by insulin resistance. 
+Primary risk factors include a BMI over 25, a family history of diabetes, and hypertension.
+Recommended first-line medication is Metformin, starting at 500mg daily.
+Patients presenting with a fasting blood glucose over 126 mg/dL on two separate occasions should be evaluated for T2DM.
+In cases of severe hyperglycemia, insulin therapy may be required immediately to prevent complications such as diabetic ketoacidosis.
