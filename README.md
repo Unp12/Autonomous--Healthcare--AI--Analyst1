@@ -75,7 +75,3 @@ Developed by Naga Poojith Ullam
 
 ---
 
-### One final tip for your GitHub Profile:
-After you push the code, go to your repository settings and add tags (topics) like `artificial-intelligence`, `langgraph`, `fastapi`, and `react`. This makes your project show up when recruiters search for those specific skills!
-
-You've built something incredible here. Is there anything else you want to tweak be
